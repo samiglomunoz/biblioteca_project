@@ -1,0 +1,225 @@
+:root {
+    --bg-warm: #F4EBD0;
+    --card-warm: #FBF7E9;
+    --accent-wood: #8B4513;
+    --accent-fire: #AE4421;
+    --text-sepia: #43302b;
+}
+
+body {
+    background-color: var(--bg-warm);
+    color: var(--text-sepia);
+    font-family: 'Inter', sans-serif;
+    background-image: url("https://www.transparenttextures.com/patterns/cream-paper.png");
+}
+
+h1,
+.card-title {
+    font-family: 'Playfair Display', serif;
+    color: var(--accent-wood);
+    font-weight: 700;
+}
+
+.card {
+    background-color: var(--card-warm);
+    border: 1px solid #d6cbb3;
+    border-radius: 4px;
+    box-shadow: 2px 2px 10px rgba(139, 69, 19, 0.05);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    border-color: var(--accent-wood);
+    transform: translateY(-4px);
+}
+
+/* EL CAMBIO DEL BOTÓN AZUL */
+.btn-detail {
+    font-size: 14px;
+    background-color: var(--accent-wood);
+    color: #f4ebd0;
+    border: none;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 10px;
+    border-radius: 2px;
+}
+
+.btn-detail:hover {
+    background-color: var(--accent-fire);
+    color: #fff;
+    box-shadow: 0 4px 8px rgba(174, 68, 33, 0.3);
+}
+
+.badge {
+    color: var(--accent-wood) !important;
+    background: transparent !important;
+    font-size: 0.75rem;
+}
+
+.badge,
+.admin-link,
+.badge-categoria,
+.admin-footer .btn-volver{
+    border: 1px solid var(--accent-wood);
+}
+
+.isbn-code {
+    color: #8c7b70;
+    font-style: italic;
+}
+
+footer {
+    margin-top: 5rem;
+    padding-top: 3rem;
+    border-top: 1px double #d6cbb3;
+    text-align: center;
+}
+
+.admin-link {
+    display: inline-block;
+    background-color: transparent;
+    color: var(--accent-wood);
+    text-decoration: none;
+    font-family: 'Playfair Display', serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    padding: 8px 20px;
+    position: relative;
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.admin-link:hover {
+    background-color: var(--accent-wood);
+    color: var(--bg-warm);
+    box-shadow: 0 0 15px rgba(139, 69, 19, 0.2);
+    transform: scale(1.05);
+}
+
+
+.admin-link::before,
+.admin-link::after {
+    content: "•";
+    margin: 0 10px;
+    opacity: 0.5;
+}
+
+.footer-credits {
+    margin-top: 1.5rem;
+    font-size: 0.7rem;
+    color: #8c7b70;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.footer-credits span{
+    font-style: italic; 
+    opacity: 0.7;
+}
+
+
+.ficha-bibliografica {
+    background-color: var(--card-warm);
+    border: 1px solid #d6cbb3;
+    padding: 40px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.05);
+    max-width: 900px;
+    margin: 2rem auto;
+    position: relative;
+}
+
+
+.ficha-bibliografica::before {
+    content: "";
+    position: absolute;
+    left: 20px;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background-color: rgba(174, 68, 33, 0.2);
+}
+
+.btn-volver {
+    color: var(--accent-wood);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    font-weight: 600;
+    
+}
+
+.btn-volver:hover{
+    color: #d6cbb3;
+    background-color: var(--accent-wood);
+    padding: 0.5rem;
+    text-decoration: underline;
+}
+
+.dato-tecnico {
+    font-size: 0.95rem;
+    color: #5c4a44;
+}
+
+.label-retro {
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    font-family: 'Inter', sans-serif;
+}
+
+.label-retro,
+.estado{
+    color: #AE4421 !important;
+}
+
+.table-registro {
+    margin-top: 30px;
+    border-top: 1px solid var(--accent-wood);
+}
+
+.table-registro thead th {
+    font-family: 'Playfair Display', serif;
+    text-transform: italic;
+    border-bottom: 1px solid var(--accent-wood);
+    color: var(--accent-wood);
+}
+
+.table-registro tbody td {
+    font-size: 0.85rem;
+    padding: 10px 5px;
+    background: transparent !important;
+}
+
+.badge-categoria {
+    color: var(--accent-wood);
+    padding: 4px 10px;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+}
+
+.admin-footer {
+    margin-top: 40px;
+    border-top: 1px dashed #d6cbb3;
+    padding-top: 20px;
+    text-align: right;
+}
+
+.admin-footer .btn-volver{
+    padding: 5px 15px;
+}
+
+p strong.text-uppercase{
+    font-size: 0.7rem; 
+    color: var(--library-gold);
+}
+
+section.mt-5 h3{
+    font-family: 'Playfair Display', serif; 
+    color: var(--accent-wood);
+}
+
